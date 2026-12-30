@@ -1,4 +1,11 @@
-![TOQLabs Copper — Computer vision models](assets/copper.png)
+![TOQLabs Copper](assets/copper.png)
+
+<p align="center">
+  <a href="https://github.com/toqlabs/Copper/pulls"><img src="assets/status.svg" alt="Status: In development"></a>
+  <a href="#model-variants"><img src="assets/variants.svg" alt="Variants: 4"></a>
+  <a href="#license"><img src="assets/license.svg" alt="License: MIT"></a>
+  <a href="https://toqlabs.com"><img src="assets/lab.svg" alt="Lab: TOQLabs"></a>
+</p>
 
 <p align="center">
   <a href="https://toqlabs.com/research/copper">Announcement</a> ·
@@ -9,23 +16,29 @@
 
 **Copper** is our first family of computer vision models at [TOQLabs](https://toqlabs.com). We design the neural network architectures and train each model from scratch.
 
-## Model variants
+<a name="model-variants"></a>
+
+## 📦 Model variants
 
 | Model | Size | Weights |
 | --- | --- | --- |
-| <img src="assets/size-1.svg" alt="" align="absmiddle"> **Copper XT** | Extra Tiny | Planned |
-| <img src="assets/size-2.svg" alt="" align="absmiddle"> **Copper Tiny** | Tiny | Planned |
-| <img src="assets/size-3.svg" alt="" align="absmiddle"> **Copper Small** | Small | Planned |
-| <img src="assets/size-4.svg" alt="" align="absmiddle"> **Copper Base** | Base | Planned |
+| **Copper XT** | Extra Tiny | Planned |
+| **Copper Tiny** | Tiny | Planned |
+| **Copper Small** | Small | Planned |
+| **Copper Base** | Base | Planned |
 
-## Release plan
+<a name="release-plan"></a>
 
-> **In development**<br>
+## 🚀 Release plan
+
+> **🚧 In development**<br>
 > We’re targeting **February 2027** for the release of the model weights and research papers.
 
 Follow development in [pull requests](https://github.com/toqlabs/Copper/pulls) or check [releases](https://github.com/toqlabs/Copper/releases) for published versions.
 
-## License
+<a name="license"></a>
+
+## ⚖️ License
 
 The repository uses the [MIT License](LICENSE) for code. Licensing terms for the model weights have yet to be announced.
 
